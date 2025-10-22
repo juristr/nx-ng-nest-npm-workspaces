@@ -30,7 +30,7 @@
   },
   "workspaces": [
     "packages/*",
-    "apps/*"
+    "packages/shared/*"
   ],
   "dependencies": {
     "@nestjs/common": "^11.0.0",
